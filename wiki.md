@@ -31,3 +31,16 @@ Join my Discord Server of just create an issue. [Tutorial here on how to create 
 ### Something broke for you and you can't fix/restore it?
 
 Well, as i said above. You can use [Restore Point](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue) to restore your settings and tweaks made to Windows.
+
+### Known issues
+
+Script might break certain features, and they're listed here with code to fix that issue!
+
+* File Sharing Software
+
+```powershell
+[Array]@("workfolderssvc", "LanmanServer", "workfolderssvc") | ForEach-Object{
+  Set-Service -Name $_ -StartupType Automatic -ErrorAction SilentlyContinue | Out-Null
+  Start-Service -Name $_ -ErrorAction SilentlyContinue | Out-Null
+}
+```
