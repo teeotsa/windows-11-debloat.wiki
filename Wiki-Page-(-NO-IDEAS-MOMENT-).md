@@ -44,3 +44,9 @@ Script might break certain features, and they're listed here with code to fix th
   Start-Service -Name $_ -ErrorAction SilentlyContinue | Out-Null
 }
 ```
+
+* No Lock Screen Customization
+
+```powershell
+Remove-ItemProperty -Path "HKLM:\SOFTWARE\Policies\Microsoft\Windows\Personalization" -Name "NoLockScreen" -ErrorAction SilentlyContinue
+```
