@@ -1,1 +1,3 @@
-Welcome to the windows-11-debloat wiki!
+On our wiki page, you can find some useful information!
+
+(Please excuse me, I'm just lazy so this Wiki might not be updated that frequently)
